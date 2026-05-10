@@ -1,0 +1,12 @@
+transaction_id,transaction_date_gateway,merchant_id_gateway,amount_usd_gateway,status_gateway,payment_method_gateway,transaction_date_ledger,merchant_id_ledger,amount_usd_ledger,status_ledger,payment_method_ledger,_merge,reconciliation_status
+r001,2026-03-01,m001,1200.0,success,upi,2026-03-01,m001,1200.0,success,upi,both,matched
+r002,2026-03-01,m002,900.0,success,card,2026-03-01,m002,850.0,success,card,both,amount_mismatch
+r003,2026-03-02,m001,500.0,success,wallet,2026-03-02,m001,500.0,success,wallet,both,matched
+r004,,,,,,2026-03-02,m003,2100.0,success,card,right_only,missing_in_gateway
+r005,2026-03-03,m004,7200.0,failed,card,2026-03-03,m004,7200.0,success,card,both,status_mismatch
+r006,2026-03-03,m002,950.0,success,upi,2026-03-03,m002,950.0,success,upi,both,matched
+r007,2026-03-04,m005,3300.0,failed,netbanking,2026-03-04,m005,3300.0,failed,netbanking,both,matched
+r008,2026-03-04,m001,600.0,success,card,2026-03-04,m001,640.0,success,card,both,amount_mismatch
+r009,2026-03-05,m002,4100.0,success,card,2026-03-05,m002,4100.0,success,card,both,matched
+r010,,,,,,2026-03-05,m004,2500.0,success,wallet,right_only,missing_in_gateway
+r011,2026-03-05,m003,1800.0,success,card,,,,,,left_only,missing_in_ledger
